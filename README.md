@@ -14,6 +14,5 @@ A beginner-friendly **Python command-line calculator** that supports addition, s
 
 ---
 
-## 📂 Project Structure
 
 
